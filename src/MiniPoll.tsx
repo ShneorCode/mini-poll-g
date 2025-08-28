@@ -33,7 +33,7 @@ export default function MiniPoll() {
     if (votes.every((v) => v === 0)) return "No leader yet.";
     const maxVotes = Math.max(...votes);
     const leaders = options.filter((_, i) => votes[i] === maxVotes);
-    return leaders.length > 1 ? "It’s a tie!" : `Leader: ${leaders[0]}`;
+    return leaders.length > 1 ? "It's a tie!" : `Leader: ${leaders[0]}`;
   };
 
   return (
